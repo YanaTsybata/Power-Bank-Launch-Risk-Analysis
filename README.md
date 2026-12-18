@@ -135,3 +135,4 @@ After launch
 - Visualizations: [images/](images/) folder, Tableau Public charts exported as PNG and the ERD from dbdiagram.io.
 - Data collection scripts: [scripts/](scripts/) folder (`check_categories.py` downloads recalls from the CPSC Recalls API, `build_scope.py` finds lithium products by keywords, `split_tables.py` splits the data into tables).
 - Source data: [data/](data/) folder (`lithium_candidates.csv` with the manual check of lithium products). Raw data (`recalls_all.json`) is not uploaded because of its size, run `check_categories.py` to download it.
+
